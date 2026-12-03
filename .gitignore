@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+.vercel/
+data/*.db*
+.env*
+!.env.example
+*.tsbuildinfo
+.DS_Store
